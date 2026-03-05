@@ -71,13 +71,13 @@ Senior Frontend Developer with **7+ years experience** in building modern UI app
 ## 🔗 Connect With Me
 
 LinkedIn  
-(Add your linkedin link)
+https://www.linkedin.com/in/nitesh-malviya-361005113/
 
 GitHub  
-(Add your github link)
+https://github.com/niteshmalviya78
 
 Naukri  
-(Add your naukri profile link)
+https://www.naukri.com/mnjuser/profile
 
 ---
 
